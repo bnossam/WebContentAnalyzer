@@ -1,0 +1,14 @@
+# requirements.txt
+fastapi
+uvicorn
+requests
+beautifulsoup4
+fpdf
+textblob
+textstat
+google-generativeai
+trafilatura
+newspaper3k
+extruct
+selenium
+webdriver-manager

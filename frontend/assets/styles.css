@@ -1,0 +1,102 @@
+/* InsightFlow Dark Mode Dashboard Styles */
+
+body {
+    color: #EAEAEA;
+    background-color: #0F172A; /* Dark blue-gray background */
+}
+
+/* --- Sidebar Styles --- */
+[data-testid="stSidebar"] {
+    background-color: #1E293B; /* Slightly lighter sidebar */
+    border-right: 1px solid #334155;
+}
+
+[data-testid="stSidebar"] h2 {
+    color: #94A3B8;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* --- Main Content Area --- */
+.main .block-container {
+    padding-top: 2rem;
+}
+
+/* --- General Card Style --- */
+.dashboard-card {
+    background-color: #1E293B;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 10px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border: 1px solid #334155;
+    height: 100%;
+}
+
+.card-title {
+    font-size: 1.3rem;
+    color: #E2E8F0;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* --- KPI Card Specifics --- */
+.kpi-card {
+    text-align: center;
+}
+
+.kpi-title {
+    font-size: 1rem;
+    color: #94A3B8; /* Lighter text for title */
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.kpi-value {
+    font-size: 3rem;
+    color: #F8FAFC;
+    font-weight: bold;
+}
+
+.kpi-descriptor {
+    font-size: 0.9rem;
+    color: #64748B;
+}
+
+/* --- Button Styles --- */
+.stButton>button {
+    background-color: #3B82F6; /* Vibrant blue */
+    color: white;
+    border-radius: 8px;
+    padding: 12px 25px;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    width: 100%;
+}
+.stButton>button:hover {
+    background-color: #2563EB;
+}
+
+.stTextArea textarea {
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+/* Custom style for the multi-URL input box */
+.multi-url-textarea textarea {
+    min-height: 100px; /* Adjusted height */
+}
+
+/* --- Footer --- */
+.footer {
+    color: #64748B;
+    font-size: 0.8rem;
+    text-align: center;
+    padding-top: 10px;
+}
+

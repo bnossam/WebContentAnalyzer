@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Content Analysis Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        .metric {
+            background-color: #f2f2f2;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Web Content Analysis Report</h1>
+        <p><strong>URL:</strong> {{ url }}</p>
+        
+        <h2>Summary</h2>
+        <p>{{ summary }}</p>
+        
+        <h2>Metrics</h2>
+        <div class="metric">
+            <strong>Word Count:</strong> {{ word_count }}
+        </div>
+        <div class="metric">
+            <strong>Readability Score (Flesch):</strong> {{ readability }}
+        </div>
+        
+        <h2>Sentiment Analysis</h2>
+        <div class="metric">
+            <strong>Polarity:</strong> {{ sentiment.polarity }}
+        </div>
+        <div class="metric">
+            <strong>Subjectivity:</strong> {{ sentiment.subjectivity }}
+        </div>
+        
+        <h2>Key Insights</h2>
+        <p>{{ insights }}</p>
+    </div>
+</body>
+</html>
